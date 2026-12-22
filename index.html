@@ -449,8 +449,8 @@
      * 3) يُنصح بتقييد المفتاح في Google Cloud Console على رابط موقعك فقط.
      *************************************************************************/
     const KEY_PART_1 = "AQ.Ab8RN6LzrjjbKJ1VNcu20PFGG";
-   const KEY_PART_2 = "dOnWCVuW8xMGL3_n1Ge9c4OoQ";
-
+const KEY_PART_2 = "dOnWCVuW8xMGL3_n1Ge9c4OoQ";
+    
     function getApiKey() {
       return `${KEY_PART_1}${KEY_PART_2}`.trim();
     }
@@ -1331,7 +1331,7 @@ ${preferredLaw ? `القانون المفضل من المستخدم: ${preferred
 `.trim();
 
       try {
-        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+        const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(apiKey)}`;
 
         const response = await fetch(endpoint, {
           method: "POST",
